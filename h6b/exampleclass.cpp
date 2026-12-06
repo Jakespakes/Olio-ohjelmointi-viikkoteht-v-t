@@ -2,7 +2,7 @@
 
 ExampleClass::ExampleClass() {
     qDebug()<<"Start";
-    QObject::connect(this, &ExampleClass::readyToSay, this, &ExampleClass::sayHelloSlot);
+    connect(this, &ExampleClass::readyToSay, this, &ExampleClass::sayHelloSlot);
     qDebug()<<"End";
 }
 

@@ -10,8 +10,7 @@ SOURCES += \
         exampleclass.cpp \
         main.cpp
 
-TRANSLATIONS += \
-    h6b_en_US.ts
+TRANSLATIONS +=
 CONFIG += lrelease
 CONFIG += embed_translations
 
